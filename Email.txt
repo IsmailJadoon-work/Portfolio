@@ -1,0 +1,5 @@
+SMPT.js
+password: 9D10EFEE87CC60B5F442159E9E7C867CED67
+security token: ff21f671-48a0-42d7-b9c5-2cd749db1083
+0a03b3bf-460b-475f-b97f-b476f3213b0e
+https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/emil.min.js
